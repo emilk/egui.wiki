@@ -23,6 +23,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui-file-dialog](https://crates.io/crates/egui-file-dialog) | Provides an easy-to-use file dialog (a.k.a. file explorer, file picker) directly in egui. |
 | [egui_file](https://crates.io/crates/egui_file) | File dialog window (a.k.a. file picker) for egui. |
 | [egui_logger](https://crates.io/crates/egui_logger) | Adds a display for the `log` crate in `egui`. |
+| [egui_modal](https://github.com/n00kii/egui-modal) | Adds modal dialogs to egui. |
 
 <!-- TODO: Better name for this -->
 ### Other Visible Additions
