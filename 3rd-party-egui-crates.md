@@ -1,4 +1,4 @@
-If you are looking for integration libraries, see <https://github.com/emilk/egui#integrations>.
+If you are looking for integration libraries, see <https://github.com/emilk/egui#integrations> and [[3rd-party-integrations]].
 
 <!-- TODO: organize up by category -->
 
