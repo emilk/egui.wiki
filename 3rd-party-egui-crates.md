@@ -24,6 +24,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui_file](https://crates.io/crates/egui_file) | File dialog window (a.k.a. file picker) for egui. |
 | [egui_logger](https://crates.io/crates/egui_logger) | Adds a display for the `log` crate in `egui`. |
 | [egui_modal](https://github.com/n00kii/egui-modal) | Adds modal dialogs to egui. |
+| [egui_code_editor](https://github.com/p4ymak/egui_code_editor) | A code editor with syntax highlighting and numbered lines. |
 
 <!-- TODO: Better name for this -->
 ### Other Visible Additions
