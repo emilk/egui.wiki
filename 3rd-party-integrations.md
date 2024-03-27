@@ -3,4 +3,4 @@ This is a list of additional 3rd party integrations that are not listed in the [
 
 | Name      | Description                                                            | Repo                                         | Latest supported egui |
 |-----------|------------------------------------------------------------------------|----------------------------------------------|-----------------------|
-| egui-sfml | Integration for [rust-sfml](https://github.com/jeremyletang/rust-sfml) | https://github.com/crumblingstatue/egui-sfml | 0.26 (main branch)    |
+| egui-sfml | Integration for [rust-sfml](https://github.com/jeremyletang/rust-sfml) | https://github.com/crumblingstatue/egui-sfml | 0.27 (main branch)    |
