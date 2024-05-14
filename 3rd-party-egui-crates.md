@@ -9,6 +9,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui_json_tree](https://crates.io/crates/egui_json_tree) | An interactive JSON tree visualization library for egui, with search and highlight functionality. |
 | [egui_pull_to_refresh](https://crates.io/crates/egui_pull_to_refresh) | Wrapping widget adding "pull down to refresh" functionality to it's contents. |
 | [walkers](https://crates.io/crates/walkers) | A slippy maps widget supporting OpenStreetMap, mapbox, and compatible tile servers. |
+| [egui_form](https://crates.io/crates/egui_form) | Form validation and a form field widget for egui |
 
 ### Containers
 | Name | Description |
@@ -55,4 +56,4 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 ### Other Lists
 | Name | Description |
 |------|-------------|
-| [hello_egui](https://crates.io/crates/hello_egui) | A collection of useful egui crates crated by lucasmerlin.
+| [hello_egui](https://crates.io/crates/hello_egui) | A collection of useful egui crates crated by lucasmerlin while building HelloPaint.
