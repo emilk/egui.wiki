@@ -44,6 +44,8 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [EguiStruct](https://crates.io/crates/egui_struct) | Rust derive macro that creates egui UI's from arbitrary structs and enums. |
 | [egui_hotkey](https://crates.io/crates/egui_hotkey) | Simple hotkey library. |
 | [egui_inspect](https://crates.io/crates/egui_inspect) | Adds rust helper macros to automatically generate boilerplate code to inspect structures. |
+| [egui_router](https://crates.io/crates/egui_router) | SPA router for egui with support for customizable page transitions and sharable urls. |
+
 
 ### Theming
 | Name | Description |
