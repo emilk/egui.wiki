@@ -6,10 +6,11 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 |------|-------------|
 | [egui_commonmark](https://crates.io/crates/egui_commonmark) | A viewer for CommonMark (a Markdown dialect). |
 | [egui_dnd](https://crates.io/crates/egui_dnd) | Drag-and-drop library. |
+| [egui_form](https://crates.io/crates/egui_form) | Form validation and a form field widget for egui |
 | [egui_json_tree](https://crates.io/crates/egui_json_tree) | An interactive JSON tree visualization library for egui, with search and highlight functionality. |
+| [egui_plot](https://github.com/emilk/egui_plot) | 2D plotting / graphing |
 | [egui_pull_to_refresh](https://crates.io/crates/egui_pull_to_refresh) | Wrapping widget adding "pull down to refresh" functionality to it's contents. |
 | [walkers](https://crates.io/crates/walkers) | A slippy maps widget supporting OpenStreetMap, mapbox, and compatible tile servers. |
-| [egui_form](https://crates.io/crates/egui_form) | Form validation and a form field widget for egui |
 
 ### Containers
 | Name | Description |
