@@ -10,6 +10,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui_json_tree](https://crates.io/crates/egui_json_tree) | An interactive JSON tree visualization library for egui, with search and highlight functionality. |
 | [egui_plot](https://github.com/emilk/egui_plot) | 2D plotting / graphing |
 | [egui_pull_to_refresh](https://crates.io/crates/egui_pull_to_refresh) | Wrapping widget adding "pull down to refresh" functionality to it's contents. |
+| [egui_table](https://github.com/rerun-io/egui_table) | A powerful table layout
 | [walkers](https://crates.io/crates/walkers) | A slippy maps widget supporting OpenStreetMap, mapbox, and compatible tile servers. |
 
 ### Containers
