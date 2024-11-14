@@ -1,4 +1,4 @@
-If you are looking for integration libraries, see [[3rd-party-integrations]].
+If you are looking for integration libraries, see <https://github.com/emilk/egui#integrations> and [[3rd-party-integrations]].
 
 <!-- TODO: More detailed descriptions for a lot of these crates -->
 ### Widgets
