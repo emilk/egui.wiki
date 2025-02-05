@@ -58,6 +58,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui-theme](https://crates.io/crates/egui-theme) | Serialize and store style and font data between applications. |
 | [egui-stylist](https://github.com/jacobsky/egui-stylist) | (inactive) Embeddable theme editor. [Active fork](https://github.com/EmbarkStudios/egui-stylist/)|
 | [egui-fontcfg](https://github.com/crumblingstatue/egui-fontcfg) | Simple UI to edit egui font data, and add user fonts |
+| [egui_colors](https://crates.io/crates/egui_colors) | Color styling toolkit for egui. |
 
 ### Other Lists
 | Name | Description |
