@@ -13,6 +13,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui_table](https://github.com/rerun-io/egui_table) | A powerful table layout
 | [walkers](https://crates.io/crates/walkers) | A slippy maps widget supporting OpenStreetMap, mapbox, and compatible tile servers. |
 | [egui_double_slider](https://crates.io/crates/egui_double_slider) | A double slider (two-handed) widget for egui. |
+| [egui-multiselect](https://crates.io/crates/egui-multiselect)| Multiselect widget for egui.|
 
 ### Containers
 | Name | Description |
