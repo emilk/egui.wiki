@@ -19,6 +19,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | Name | Description |
 |------|-------------|
 | [egui_dock](https://crates.io/crates/egui_dock) | Tabs and docking support. |
+| [egui_taffy](https://crates.io/crates/egui_taffy) | Flexible egui layout library that supports CSS Block, Flexbox, Grid layouts. |
 | [egui_flex](https://crates.io/crates/egui_flex) | Flex layout for egui. |
 | [egui_tiles](https://github.com/rerun-io/egui_tiles) | Tabs, grids, and docking support. |
 | [egui_infinite_scroll](https://crates.io/crates/egui_infinite_scroll) | Scrollable widget with that supports loading items of varying heights, from the top or bottom of the list. |
