@@ -43,7 +43,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui-notify](https://crates.io/crates/egui-notify) | Simple notifications library. |
 | [egui-toast](https://crates.io/crates/egui-toast) | Customizable toast notifications. |
 | [egui_cable](https://crates.io/crates/egui_cable) | A generic and extensible data-oriented widget for connecting ports by cables. |
-| [egui_node_graph](https://crates.io/crates/egui_node_graph) | A featureful, customizable library to create node graphs. |
+| [egui_node_graph](https://crates.io/crates/egui_node_graph) | (inactive) A featureful, customizable library to create node graphs. |
 
 ### Functionality
 | Name | Description |
