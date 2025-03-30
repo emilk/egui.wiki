@@ -52,6 +52,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui_hotkey](https://crates.io/crates/egui_hotkey) | Simple hotkey library. |
 | [egui_inspect](https://crates.io/crates/egui_inspect) | Adds rust helper macros to automatically generate boilerplate code to inspect structures. |
 | [egui_router](https://crates.io/crates/egui_router) | SPA router for egui with support for customizable page transitions and sharable urls. |
+| [egui_hooks](https://crates.io/crates/egui_hooks) | React-like hooks for egui |
 
 
 ### Theming
