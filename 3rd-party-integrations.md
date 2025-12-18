@@ -19,7 +19,6 @@ This is a list of 3rd party egui integrations.
 | [egui-winit-ash-integration](https://github.com/MatchaChoco010/egui-winit-ash-integration)   | Integration for [winit](https://github.com/rust-windowing/winit) and [ash](https://github.com/MaikKlein/ash) |
 | [fltk-egui](https://crates.io/crates/fltk-egui)                                              | Integration for [fltk-rs](https://github.com/fltk-rs/fltk-rs)                                                |
 | [ggegui](https://github.com/NemuiSen/ggegui)                                                 | Integration for the [ggez](https://ggez.rs/) game framework                                                  |
-| [godot-egui](https://github.com/setzer22/godot-egui)                                         | Integration for [godot-rust](https://github.com/godot-rust/godot-rust)                                       |
 | [gtk-egui-area](https://github.com/ilya-zlobintsev/gtk-egui-area)                            | Integration for [gtk-rs](https://github.com/gtk-rs/gtk4-rs)                                                  |
 | [nannou_egui](https://github.com/nannou-org/nannou/tree/master/nannou_egui)                  | Integration for [nannou](https://nannou.cc)                                                                  |
 | [notan_egui](https://github.com/Nazariglez/notan/tree/main/crates/notan_egui)                | Integration for [notan](https://github.com/Nazariglez/notan)                                                 |
