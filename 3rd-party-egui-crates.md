@@ -47,6 +47,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui-toast](https://crates.io/crates/egui-toast) | Customizable toast notifications. |
 | [egui_cable](https://crates.io/crates/egui_cable) | A generic and extensible data-oriented widget for connecting ports by cables. |
 | [egui_node_graph](https://crates.io/crates/egui_node_graph) | (inactive) A featureful, customizable library to create node graphs. |
+| [iconflow](https://crates.io/crates/iconflow) | 🎨 Unified icon library with 10+ embedded icon packs (Bootstrap, Heroicons, Phosphor, Lucide, Tabler and more). Type-safe API with zero runtime overhead. |
 
 ### Functionality
 | Name | Description |
