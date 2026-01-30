@@ -17,6 +17,8 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui-multiselect](https://crates.io/crates/egui-multiselect)| Multiselect widget for egui.|
 | [egui-circular-progress-bar](https://crates.io/crates/egui-circular-progress-bar)| Circular Progress Bar Widget for egui.|
 | [egui-shadcn](https://github.com/FerrisMind/shadcn-rs) ([crates.io](https://crates.io/crates/egui-shadcn)) | Shadcn/ui-inspired minimalist component library |
+| [egui-vid](https://github.com/egui-vid/egui-vid) | Zero-copy hardware-accelerated video player Android, Linux, MacOS, Web |                                                                                                             
+
 
 
 ### Containers
