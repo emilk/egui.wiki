@@ -70,6 +70,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui-stylist](https://github.com/jacobsky/egui-stylist) | (inactive) Embeddable theme editor. [Active fork](https://github.com/EmbarkStudios/egui-stylist/)|
 | [egui-fontcfg](https://github.com/crumblingstatue/egui-fontcfg) | Simple UI to edit egui font data, and add user fonts |
 | [egui_colors](https://crates.io/crates/egui_colors) | Color styling toolkit for egui. |
+| [twill](https://github.com/FerrisMind/twill) | Idiomatic Rust styling library inspired by Tailwind for Native GUI (egui/iced) |
 
 ### Other Lists
 | Name | Description |
