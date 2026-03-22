@@ -19,8 +19,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui-circular-progress-bar](https://crates.io/crates/egui-circular-progress-bar)| Circular Progress Bar Widget for egui.|
 | [egui-shadcn](https://github.com/FerrisMind/shadcn-rs) ([crates.io](https://crates.io/crates/egui-shadcn)) | Shadcn/ui-inspired minimalist component library |
 | [lumina-video](https://github.com/lumina-video/lumina-video/) | Zero-copy hardware-accelerated video player Android, Linux, MacOS, Web |                                                                                                             
-
-
+| [egui-jxl](https://crates.io/crates/egui-jxl) | A progressive JPEG XL (.jxl) image loader and rendering widget. |
 
 ### Containers
 | Name | Description |
@@ -61,7 +60,6 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui_router](https://crates.io/crates/egui_router) | SPA router for egui with support for customizable page transitions and sharable urls. |
 | [egui_hooks](https://crates.io/crates/egui_hooks) | React-like hooks for egui |
 | [egui-async](https://crates.io/crates/egui-async) | Batteries-included methods for async tasks, and binding async results to your UI |
-
 
 ### Theming
 | Name | Description |
