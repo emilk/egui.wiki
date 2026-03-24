@@ -20,7 +20,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui-shadcn](https://github.com/FerrisMind/shadcn-rs) ([crates.io](https://crates.io/crates/egui-shadcn)) | Shadcn/ui-inspired minimalist component library |
 | [lumina-video](https://github.com/lumina-video/lumina-video/) | Zero-copy hardware-accelerated video player Android, Linux, MacOS, Web |                                                                                                             
 | [egui-jxl](https://crates.io/crates/egui-jxl) | A progressive JPEG XL (.jxl) image loader and rendering widget. |
-| [egui_pie_menu](https://github.com/Deuracell/egui_pie_menu/tree/main) | A pie menu (radial) system mimicking the one in Blender. |
+| [egui_pie_menu](https://github.com/Deuracell/egui_pie_menu/tree/main) | A pie menu (radial) system, heavily inspired by Blender. |
 
 ### Containers
 | Name | Description |
