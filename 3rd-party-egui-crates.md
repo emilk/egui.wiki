@@ -61,6 +61,8 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui_router](https://crates.io/crates/egui_router) | SPA router for egui with support for customizable page transitions and sharable urls. |
 | [egui_hooks](https://crates.io/crates/egui_hooks) | React-like hooks for egui |
 | [egui-async](https://crates.io/crates/egui-async) | Batteries-included methods for async tasks, and binding async results to your UI |
+| [egui_layout_job_macro](https://crates.io/crates/egui_layout_job_macro) | Macros for `LayoutJob` and `TextFormat` |
+
 
 ### Theming
 | Name | Description |
