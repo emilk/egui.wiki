@@ -73,6 +73,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [egui-fontcfg](https://github.com/crumblingstatue/egui-fontcfg) | Simple UI to edit egui font data, and add user fonts |
 | [egui_colors](https://crates.io/crates/egui_colors) | Color styling toolkit for egui. |
 | [twill](https://github.com/FerrisMind/twill) | Idiomatic Rust styling library inspired by Tailwind for Native GUI (egui/iced) |
+| [modern-egui](https://github.com/marc0x71/modern-egui) ([crates.io](https://crates.io/crates/modern-egui)) | A modern theme and UI helpers (typography, spacing, buttons) for egui. |
 
 ### Other Lists
 | Name | Description |
