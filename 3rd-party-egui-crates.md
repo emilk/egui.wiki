@@ -21,6 +21,7 @@ If you are looking for integration libraries, see <https://github.com/emilk/egui
 | [lumina-video](https://github.com/lumina-video/lumina-video/) | Zero-copy hardware-accelerated video player Android, Linux, MacOS, Web |                                                                                                             
 | [egui-jxl](https://crates.io/crates/egui-jxl) | A progressive JPEG XL (.jxl) image loader and rendering widget. |
 | [egui_pie_menu](https://github.com/Deuracell/egui_pie_menu/tree/main) | A pie menu (radial) system, heavily inspired by Blender. |
+| [egui-charts](https://github.com/userFRM/egui-charts) ([demo](https://userfrm.github.io/egui-charts/demo/)) | Financial charting widget: candlesticks and other chart types, studies, drawing tools, order flow and replay, fed with your own historical and streaming data. |
 
 ### Containers
 | Name | Description |
